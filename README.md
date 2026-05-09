@@ -1,0 +1,2 @@
+# lsg
+Love Story Game .
